@@ -208,6 +208,12 @@ const NotificationSetting = () => {
           return false
         }
         break
+      case '6':
+        if (chatID === '' || /\s/.test(chatID)) {
+          setError('Topic name is required (no spaces)')
+          return false
+        }
+        break
       default:
         break
     }
@@ -672,6 +678,7 @@ const NotificationSetting = () => {
               <Option value='1'>Telegram</Option>
               <Option value='2'>Pushover</Option>
               <Option value='3'>Webhooks</Option>
+              <Option value='6'>ntfy</Option>
             </Select>
             {notificationTarget === '1' && (
               <>
@@ -723,6 +730,24 @@ const NotificationSetting = () => {
                   value={chatID}
                   onChange={e => setChatID(e.target.value)}
                   placeholder='User ID'
+                  sx={{
+                    width: '200px',
+                  }}
+                />
+              </>
+            )}
+            {notificationTarget === '6' && (
+              <>
+                <Typography level='body-xs'>
+                  Notifications are sent to your self-hosted ntfy server. The
+                  server URL is configured by the administrator. Subscribe to
+                  the topic name below in the ntfy app to receive pushes.
+                </Typography>
+                <Typography level='body-sm'>Topic</Typography>
+                <Input
+                  value={chatID}
+                  onChange={e => setChatID(e.target.value)}
+                  placeholder='e.g. chores-artur'
                   sx={{
                     width: '200px',
                   }}
