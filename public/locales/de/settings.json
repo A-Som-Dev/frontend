@@ -1,0 +1,174 @@
+{
+  "title": "Einstellungen",
+  "circleSettings": {
+    "title": "Circle-Einstellungen",
+    "description": "Dein Konto wird automatisch mit einem Circle verbunden, wenn du einen erstellst oder beitrittst. Lade Freunde einfach ein, indem du den eindeutigen Circle-Code oder den Link unten teilst. Du erhältst unten eine Benachrichtigung, wenn jemand deinem Circle beitreten möchte. Wenn du gehen möchtest, klicke einfach auf 'Circle verlassen'.",
+    "circleCode": "Circle-Code",
+    "copyCode": "Code kopieren",
+    "copyLink": "Link kopieren",
+    "codeCopied": "Circle-Code kopiert!",
+    "linkCopied": "Circle-Link kopiert!",
+    "joinCircle": "Einem Circle beitreten",
+    "joinCirclePlaceholder": "Circle-Code eingeben",
+    "join": "Beitreten",
+    "leave": "Circle verlassen",
+    "leaveConfirmTitle": "Circle verlassen",
+    "leaveConfirmMessage": "Diesen Circle wirklich verlassen?",
+    "circleMembers": "Circle-Mitglieder",
+    "circleMemberRequests": "Beitrittsanfragen",
+    "admin": "Admin",
+    "member": "Mitglied",
+    "pending": "Ausstehend",
+    "accept": "Annehmen",
+    "reject": "Ablehnen",
+    "makeAdmin": "Zum Admin machen",
+    "makeMember": "Zum Mitglied machen",
+    "remove": "Entfernen",
+    "webhookURL": "Webhook-URL",
+    "webhookDescription": "Webhook-URL eingeben, um Benachrichtigungen für Circle-Ereignisse zu erhalten",
+    "webhookPlaceholder": "https://deine-webhook-url.com"
+  },
+  "accountSettings": {
+    "title": "Konto-Einstellungen",
+    "subscription": "Abonnement",
+    "subscriptionStatus": "Aktueller Plan",
+    "free": "Free",
+    "plus": "Plus",
+    "upgrade": "Upgraden",
+    "cancel": "Abbrechen",
+    "changePassword": "Passwort ändern",
+    "password": "Passwort",
+    "dangerZone": "Gefahrenzone",
+    "dangerZoneDescription": "Sobald du dein Konto löschst, gibt es kein Zurück. Bitte sei sicher.",
+    "deleteAccount": "Konto löschen"
+  },
+  "localization": {
+    "title": "Lokalisierung",
+    "description": "Sprache, Datumsformat und regionale Einstellungen für dein Konto anpassen.",
+    "language": "Sprache",
+    "languageDescription": "Wähle deine bevorzugte Sprache",
+    "dateFormat": "Datumsformat",
+    "dateFormatDescription": "Lege fest, wie Datumsangaben in der App dargestellt werden",
+    "timeFormat": "Zeitformat",
+    "timeFormatDescription": "12-Stunden- oder 24-Stunden-Format wählen",
+    "12hour": "12-Stunden (AM/PM)",
+    "24hour": "24-Stunden",
+    "firstDayOfWeek": "Wochenbeginn",
+    "firstDayOfWeekDescription": "Wähle, mit welchem Tag deine Woche beginnt",
+    "sunday": "Sonntag",
+    "monday": "Montag",
+    "saturday": "Samstag",
+    "formats": {
+      "mdy": "MM/TT/JJJJ (US)",
+      "dmy": "TT.MM.JJJJ (Europa)",
+      "ymd": "JJJJ-MM-TT (ISO)",
+      "long": "Lang (z.B. 1. Januar 2024)",
+      "short": "Kurz (z.B. 1. Jan 2024)"
+    }
+  },
+  "sidepanel": {
+    "title": "Seitenleisten-Anpassung",
+    "description": "Passe Layout und Sichtbarkeit der Karten in der Seitenleiste an. Nur auf größeren Bildschirmen wie Tablets und Desktops verfügbar."
+  },
+  "theme": {
+    "title": "Theme-Einstellungen",
+    "description": "Wähle, wie die Seite für dich aussieht. Lege ein Theme fest oder synchronisiere mit dem System, um automatisch zwischen Tag- und Nacht-Theme zu wechseln.",
+    "themeMode": "Theme-Modus",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System"
+  },
+  "notifications": {
+    "settingsSaved": "Einstellungen erfolgreich gespeichert",
+    "settingsSaveFailed": "Einstellungen konnten nicht gespeichert werden",
+    "invalidWebhook": "Ungültige Webhook-URL"
+  },
+  "profile": {
+    "title": "Profil-Einstellungen",
+    "description": "Anzeigename und Profilbild aktualisieren.",
+    "photoUpdated": "Foto aktualisiert",
+    "photoUpdatedMessage": "Dein Profilbild wurde erfolgreich aktualisiert!",
+    "uploadFailed": "Upload fehlgeschlagen",
+    "uploadFailedMessage": "Foto konnte nicht hochgeladen werden. Bitte erneut versuchen.",
+    "profileUpdated": "Profil aktualisiert",
+    "profileUpdatedMessage": "Deine Profilinformationen wurden erfolgreich gespeichert!",
+    "updateFailed": "Aktualisierung fehlgeschlagen",
+    "updateFailedMessage": "Profil konnte nicht aktualisiert werden. Bitte Verbindung prüfen und erneut versuchen.",
+    "changePhoto": "Foto ändern",
+    "displayName": "Anzeigename",
+    "displayNamePlaceholder": "Anzeigename eingeben",
+    "timezone": "Zeitzone",
+    "timezonePlaceholder": "Zeitzone wählen",
+    "save": "Speichern",
+    "cancel": "Abbrechen"
+  },
+  "overview": {
+    "title": "Einstellungen",
+    "subtitle": "Passe deine Erfahrung an und verwalte deine Konto-Einstellungen",
+    "upgrade": {
+      "title": "Auf Plus upgraden",
+      "description": "Schalte mächtige Features frei, um deine Produktivität zu steigern",
+      "button": "Jetzt upgraden",
+      "features": {
+        "richText": "Formatierte Beschreibungen",
+        "notifications": "Aufgaben-Benachrichtigungen",
+        "apiIntegrations": "API-Integrationen",
+        "advancedAutomation": "Erweiterte Automatisierung"
+      }
+    },
+    "sections": {
+      "profile": {
+        "title": "Profil-Einstellungen",
+        "description": "Profilinformationen, Foto, Anzeigename und Zeitzone aktualisieren."
+      },
+      "circle": {
+        "title": "Circle-Einstellungen",
+        "description": "Circle verwalten, Mitglieder einladen und Beitrittsanfragen bearbeiten."
+      },
+      "account": {
+        "title": "Konto-Einstellungen",
+        "description": "Abonnement verwalten, Passwort ändern und Konto-Löschung."
+      },
+      "subaccounts": {
+        "title": "Verwaltete Konten",
+        "description": "Unterkonten erstellen und verwalten, um sich anzumelden und zugewiesene Aufgaben zu erledigen."
+      },
+      "notifications": {
+        "title": "Benachrichtigungen",
+        "description": "Push-Benachrichtigungen, E-Mail-Alarme und Notification-Targets für Aufgaben konfigurieren."
+      },
+      "mfa": {
+        "title": "Mehr-Faktor-Authentifizierung",
+        "description": "Zusätzliche Sicherheitsebene per MFA mit Authenticator-Apps."
+      },
+      "apitokens": {
+        "title": "API-Tokens",
+        "description": "Zugriffs-Tokens für Drittanbieter-Integrationen und API-Zugriff erstellen und verwalten."
+      },
+      "storage": {
+        "title": "Speicher-Einstellungen",
+        "description": "Daten sichern und wiederherstellen, lokalen Speicher und Sync-Einstellungen verwalten."
+      },
+      "sidepanel": {
+        "title": "Seitenleisten-Anpassung",
+        "description": "Layout und Sichtbarkeit der Karten in der Seitenleiste anpassen."
+      },
+      "theme": {
+        "title": "Theme-Einstellungen",
+        "description": "Bevorzugtes Theme wählen und Hell-/Dunkelmodus konfigurieren."
+      },
+      "localization": {
+        "title": "Lokalisierung",
+        "description": "Sprache, Datums- und Zeitformat sowie regionale Einstellungen anpassen."
+      },
+      "advanced": {
+        "title": "Erweiterte Einstellungen",
+        "description": "Webhooks, Echtzeit-Updates und andere erweiterte Features für mehr Produktivität konfigurieren."
+      },
+      "developer": {
+        "title": "Entwickler-Einstellungen",
+        "description": "Technische Informationen zu Auth-Tokens, SSE-Verbindungen und Debug-Daten ansehen."
+      }
+    }
+  }
+}
